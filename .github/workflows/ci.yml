@@ -97,7 +97,7 @@ jobs:
         with:
           go-version-file: go.mod
           cache: true
-      - uses: Azure/setup-kubectl@c0c8b32d33a5244f1e5947304550403b63930415 # v5.2.0
+      - uses: Azure/setup-kubectl@776406bce94f63e41d621b960d78ee25c8b76ede # v5.2.0
         with:
           version: ${{ matrix.kubectl }}
       - name: Verify checked-in and rendered manifests
